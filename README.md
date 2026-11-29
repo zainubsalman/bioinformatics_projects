@@ -1,6 +1,6 @@
 # Bioinformatics Projects
 
-A collection of my bioinformatics and Python projects. Each folder is a separate project with its own README.
+A collection of my bioinformatics degree projects. Each folder is a separate project with its own README.
 
 ## Projects
 
