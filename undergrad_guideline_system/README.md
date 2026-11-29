@@ -1,11 +1,11 @@
-# 🎓 Undergraduate Guideline System
+Undergraduate Guideline System
 
-A web app that helps intermediate (FSc) students in Pakistan see which universities
+A code that helps intermediate (FSc) students in Pakistan see which universities
 they can realistically apply to. Enter your Matric and FSc Part I marks and your top
 three departments, and it compares your aggregate with each university's 2023
 closing merit.
 
-**Live demo:** _link coming soon_
+**Live demo:** https://undergrad-guideline.streamlit.app/
 
 ## Features
 
